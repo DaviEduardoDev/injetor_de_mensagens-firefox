@@ -1,0 +1,4 @@
+firefox_dist/
+*.zip
+*.pem
+.DS_Store

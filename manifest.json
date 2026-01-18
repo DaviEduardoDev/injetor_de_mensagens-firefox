@@ -1,0 +1,50 @@
+{
+    "action": {
+        "default_icon": "app-icon128.png",
+        "default_popup": "index.html"
+    },
+    "background": {
+        "scripts": [
+            "background.js"
+        ]
+    },
+    "content_scripts": [
+        {
+            "all_frames": true,
+            "js": [
+                "content.js"
+            ],
+            "match_about_blank": true,
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ],
+    "description": "A notepad extension with Supabase auth and copy/paste automation.",
+    "icons": {
+        "128": "app-icon128.png",
+        "16": "app-icon16.png",
+        "48": "app-icon48.png"
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "injetor-de-mensagens@davi.eduardo",
+            "strict_min_version": "142.0",
+            "data_collection_permissions": {
+                "required": [
+                    "none"
+                ],
+                "optional": []
+            }
+        }
+    },
+    "manifest_version": 3,
+    "name": "Injetor de Mensagens",
+    "permissions": [
+        "activeTab",
+        "storage",
+        "scripting",
+        "contextMenus"
+    ],
+    "version": "2.0.0"
+}
